@@ -675,9 +675,7 @@ This project is licensed under the MIT License.
 
 GitHub: https://github.com/ayushi030709
 
-LinkedIn: *(Add your LinkedIn profile)*
-
-Email: *(Add your email if you wish to share it)*
+Email: ayushimishra873@gmail.com
 
 ---
 
