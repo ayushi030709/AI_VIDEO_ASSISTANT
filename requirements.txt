@@ -27,3 +27,4 @@ mistralai
 numpy
 requests
 tqdm
+torchvision
