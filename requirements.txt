@@ -21,17 +21,9 @@ langchain-mistralai
 
 chromadb
 sentence-transformers
-huggingface-hub
 
 mistralai
-
-tiktoken
 
 numpy
 requests
 tqdm
-
-reportlab
-fpdf2
-
-watchdog
